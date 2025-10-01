@@ -1,0 +1,5 @@
+{
+  "name": "GTG Money Changer",
+  "description": "A portfolio website for GTG Money Changer, featuring live currency rates, a conversion calculator, and an admin panel to manage exchange rates.",
+  "requestFramePermissions": []
+}
